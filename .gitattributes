@@ -1,0 +1,5 @@
+game/* -text
+game/alpine-*.js binary linguist-generated=true
+*.jpg binary
+*.png binary
+*.mp4 binary
