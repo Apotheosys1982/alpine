@@ -1,5 +1,7 @@
 ## What’s new in ALPINE 1.5.6
 
+**Website update** · Add ALPINE to your Home Screen for a dedicated mountain icon. Sharing the live link keeps the Supernova preview. Rider physics and saved runs are unchanged.
+
 [Play in your browser](https://alpine-supernova.netlify.app/?hud=156) · [Download the offline game](https://github.com/Apotheosys1982/alpine/releases/download/v1.5.6/ALPINE-Supernova-1.5.6.zip)
 
 **Avalanche Crown** brings the trail count to six. Race through 42 gates, take 10 jumps and ride the 4,000 m descent to the finish. These notes include the Glacier Rails update from 1.5.5.

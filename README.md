@@ -21,6 +21,8 @@ Thread 66 gates on **Switchback Ridge** or launch over ice crevasses on **Big Ai
 </tr>
 </table>
 
+**Website update** · Add ALPINE to your Home Screen for a dedicated mountain icon. Sharing the live link keeps the Supernova preview. Rider physics and saved runs are unchanged.
+
 ## Avalanche Crown · 1.5.6
 
 [![Two riders grinding the gold and blue rails above Glacier Divide](docs/screenshots/rails.jpg)](https://alpine-supernova.netlify.app/?hud=156)
