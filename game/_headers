@@ -1,8 +1,12 @@
 /alpine-0e609dbec01b.js
-  Cache-Control: public,max-age=31536000,immutable
-/*
-  Referrer-Policy: strict-origin-when-cross-origin
-  X-Content-Type-Options: nosniff
+  Cache-Control: public, max-age=31536000, immutable
+/index.html
   Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
 /app.webmanifest
   Content-Type: application/manifest+json; charset=utf-8
